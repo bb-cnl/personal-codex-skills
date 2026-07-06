@@ -20,6 +20,15 @@ git push
 
 By default the sync script reads from `~/.codex/skills`, copies every directory that contains a `SKILL.md`, and skips system/internal directories such as `.system`.
 
+## First Remote Setup
+
+Create an empty GitHub repository named `personal-codex-skills`, then connect and push this local backup:
+
+```bash
+git remote add origin https://github.com/<your-github-username>/personal-codex-skills.git
+git push -u origin main
+```
+
 ## Install On A New Mac
 
 Install one skill with Codex's skill installer:
